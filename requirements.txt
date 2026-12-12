@@ -1,0 +1,8 @@
+torch>=2.0
+datasets==2.19.0
+tokenizers==0.19.1
+nltk
+numpy
+pandas
+matplotlib
+jupyter
