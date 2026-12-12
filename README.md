@@ -10,6 +10,13 @@
   <a href="LICENSE"><img src="https://img.shields.io/badge/license-MIT-2F5A3F" alt="MIT license"></a>
 </p>
 
+<p align="center">
+  <a href="https://nadda2005.github.io/mini-gpt-codegen/"><b>🌐 Project page</b></a> ·
+  <a href="https://github.com/nadda2005/mini-gpt-codegen/blob/main/mini_gpt_codegen.ipynb">Notebook</a>
+</p>
+
+> **On the project page:** replay all ten generations typed out, and an interactive view of the causal attention mask.
+
 A small GPT, written from the ground up in PyTorch, that reads an English description and continues with Python code.
 **No pretrained weights, no HuggingFace model classes, no Trainer**: the tokenizer, attention, Transformer blocks, training loop and sampling are all in [`mini_gpt_codegen.ipynb`](mini_gpt_codegen.ipynb).
 
