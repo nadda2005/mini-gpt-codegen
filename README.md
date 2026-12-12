@@ -1,5 +1,13 @@
 <p align="center">
   <img src="figures/banner.png" alt="Mini GPT: a decoder-only Transformer built from scratch that writes Python from English" width="100%">
+
+<p align="center">
+  <a href="https://nadda2005.github.io/mini-gpt-codegen/"><b>🌐 Project page</b></a> ·
+  <a href="https://github.com/nadda2005/mini-gpt-codegen/blob/main/mini_gpt_codegen.ipynb">Notebook</a>
+</p>
+
+> **On the project page:** replay all ten generations typed out, and an interactive view of the causal attention mask.
+
 </p>
 
 <p align="center">
